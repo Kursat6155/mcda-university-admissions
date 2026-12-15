@@ -1,0 +1,13 @@
+# SYNTHETIC / ILLUSTRATIVE DATA ONLY — NOT REAL UNIVERSITY, PROGRAMME, TUITION OR ADMISSION DATA.
+# The eight programmes (Programme A–H at "University 1–4") and every value below are fictional,
+# created solely to demonstrate the MCDA methods in this repository. Do not use them to make
+# real application decisions.
+programme,university,success_rank_threshold,tuition,city_living_cost_index,employability_score,student_satisfaction,distance_from_home_km
+Programme A,University 1,45000,320000,82,86,78,120
+Programme B,University 1,120000,210000,82,72,74,110
+Programme C,University 2,60000,420000,95,90,81,650
+Programme D,University 2,180000,150000,95,68,70,700
+Programme E,University 3,30000,280000,65,80,76,300
+Programme F,University 3,95000,190000,65,74,72,280
+Programme G,University 4,250000,90000,58,62,66,60
+Programme H,University 4,85000,240000,58,78,85,80

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "mcda-university-admissions: tercih — open multi-criteria decision-support toolkit"
+version: 0.1.0
+date-released: 2026-12-15
+authors:
+  - family-names: Deniz
+    given-names: Kürşat
+repository-code: https://github.com/Kursat6155/mcda-university-admissions
+license: MIT
+keywords:
+  - MCDA
+  - AHP
+  - TOPSIS
+  - weighted sum
+  - university admissions
