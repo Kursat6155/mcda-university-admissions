@@ -12,6 +12,9 @@ An open multi-criteria decision-support toolkit — weighted sum, AHP and TOPSIS
 (Programme A–H at "University 1–4") and every value in the example CSV are
 fictional. They are not real university, tuition, or admission data.*
 
+
+📄 **Project poster:** [PDF](docs/poster/poster.pdf) · [PNG](docs/poster/poster.png) — one-page summary of motivation, method, results and limitations.
+
 ## Why
 
 University programme choice involves competing criteria: admission difficulty,
