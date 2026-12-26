@@ -1,6 +1,7 @@
-# tercih — Open MCDA for University Programme Choice
+# mcda-university-admissions
 
 An open multi-criteria decision-support toolkit — weighted sum, AHP and TOPSIS with sensitivity analysis — applied to choosing university programmes.
+The Python package is called `tercih`, the Turkish word for "choice".
 
 [![CI](https://github.com/Kursat6155/mcda-university-admissions/actions/workflows/ci.yml/badge.svg)](https://github.com/Kursat6155/mcda-university-admissions/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -263,6 +264,14 @@ mcda-university-admissions/
     ├── test_topsis.py
     └── test_weighted_sum.py
 ```
+
+## Related projects
+
+- [strategic-program-planner](https://github.com/Kursat6155/strategic-program-planner): critical path, limited teams and Monte Carlo risk for programme schedules.
+- [energy-supply-routes](https://github.com/Kursat6155/energy-supply-routes): where crude oil and LNG flows go when a maritime chokepoint closes.
+- [robust-energy-design](https://github.com/Kursat6155/robust-energy-design): sizing a green hydrogen plant when costs and weather are uncertain.
+
+All projects by topic: [topic explorer](https://kursat6155.github.io/strategos-portfolio/).
 
 ## Contributing
 
