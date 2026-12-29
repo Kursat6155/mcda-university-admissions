@@ -1,6 +1,6 @@
-# mcda-university-admissions
+# University Choice with MCDA: Weighted Sum, AHP and TOPSIS in Python
 
-An open multi-criteria decision-support toolkit — weighted sum, AHP and TOPSIS with sensitivity analysis — applied to choosing university programmes.
+An open multi-criteria decision-support toolkit with weighted sum, AHP and TOPSIS methods, sensitivity analysis and an illustrative application to choosing university programmes.
 The Python package is called `tercih`, the Turkish word for "choice".
 
 [![CI](https://github.com/Kursat6155/mcda-university-admissions/actions/workflows/ci.yml/badge.svg)](https://github.com/Kursat6155/mcda-university-admissions/actions/workflows/ci.yml)
@@ -272,6 +272,12 @@ mcda-university-admissions/
 - [robust-energy-design](https://github.com/Kursat6155/robust-energy-design): sizing a green hydrogen plant when costs and weather are uncertain.
 
 All projects by topic: [topic explorer](https://kursat6155.github.io/strategos-portfolio/).
+
+## Related simulations
+
+- [Linear Transformations](https://eigenarium.com/en/sim/linear-transformations/): what an eigenvector is; AHP takes its weights from one.
+
+[Eigenarium](https://eigenarium.com/en/) is my free, open collection of interactive science simulations.
 
 ## Contributing
 
